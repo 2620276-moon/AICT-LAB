@@ -62,3 +62,27 @@ Instructors, classmates and potential internship reviewers.
 
 
 
+\## Project Objectives
+
+\- Create a simple student portfolio.
+
+\- Display academic achievements.
+
+\- Showcase technical skills.
+
+
+
+\## Technologies Used ##
+
+\- HTML
+
+\- CSS
+
+\- JavaScript
+
+
+
+\## Project Status ##
+
+Currently under development.
+
